@@ -5,7 +5,7 @@ The Refinement Explanation Animation Language (REAL) is used internally to speci
 See `src/algorithms/pseudocode` for examples of REAL files.
 
 ## The tags
-All tags begin with a backslash (\), but because they are used in JavaScript strings you effectively need to use double backslash (\\).
+All tags begin with a backslash (`\`), but because they are used in JavaScript strings you effectively need to use double backslash (`\\`).
 
 The full list of tags:
  - `\Note{` Start of a note for developers and programmers.  A note is not displayed in AIA.
