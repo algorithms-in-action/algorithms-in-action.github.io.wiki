@@ -1,5 +1,3 @@
-# Quick Text Edit
-
 The following parts of AiA can be easily changed without programming familiarity with the code - you can even use GitHub's online editor.
 
 - Pseudocode is stored in `src/algorithms/pseudocode/`. See [[Pseudocode Format]] for an explanation of the markup directives.

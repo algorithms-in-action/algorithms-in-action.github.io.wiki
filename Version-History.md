@@ -1,5 +1,3 @@
-# Version History
-
 This page will introduce the project version history and its contributors from top to bottom, from newest to oldest.
 
 ## 2023.07 - 2023.11

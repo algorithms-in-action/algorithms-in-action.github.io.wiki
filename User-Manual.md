@@ -1,5 +1,3 @@
-# User Manual
-
 ## About the product
 
 Computer animation is an excellent medium for capturing the dynamic nature of data structure manipulations and can be used to advantage in the teaching of algorithms and data structures. A major educational issue is the necessity of providing a means for the student to manage the complexity of the material. 

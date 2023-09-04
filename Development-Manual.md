@@ -1,5 +1,3 @@
-# Deployment Manual
-
 Algorithms in Action is written in JavaScript, using the React framework. To work on it locally, you will need to install Node.js on your computer.
 Node.js (sometimes just called "node") is a JavaScript-based web server that will allow us to view the website locally. This will also install npm, a multipurpose tool that will install 3rd party dependencies, start the app, and run test suites.
 Many modern text editors have good support for JavaScript development. If you are using IntelliJ, this codebase is already an IntelliJ project you can open. Visual Studio Code is another good alternative.

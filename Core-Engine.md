@@ -1,5 +1,3 @@
-# Core Engine
-
 These are the gory details on what AiA is doing in the background to execute and display algorithms.
 
 The application maintains a global state that is manipulated by triggering events. Events occur in response to a user action. Components render themselves based on the current state, and React triggers a re-render when the state is updated. The relevant code in found the context directory of the source tree.
