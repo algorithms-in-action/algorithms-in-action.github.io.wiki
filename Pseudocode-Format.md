@@ -1,4 +1,7 @@
+# Pseudocode Format
+
 ## The REAL pseudocode format
+
 The Refinement Explanation Animation Language (REAL) is used internally to specify the pseudocode that is displayed to the user. It consists of lines of arbitrary human-readable pseudocode with machine-interpreted tags.
 
 ## Examples

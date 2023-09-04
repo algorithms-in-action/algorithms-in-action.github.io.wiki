@@ -1,3 +1,5 @@
+# User Manual
+
 ## About the product
 
 Computer animation is an excellent medium for capturing the dynamic nature of data structure manipulations and can be used to advantage in the teaching of algorithms and data structures. A major educational issue is the necessity of providing a means for the student to manage the complexity of the material. 
@@ -144,7 +146,7 @@ The user can change animation color and text size.
 1.  Select an algorithm.
 
 2.  Click the right arrow located in the middle of the middle panel. Then the middle panel will show the next step of this algorithm by animation, and the explanation and code will show in the right panel.
- 
+
 <img src=" img/User/img2-3.png" width="600" >
 
 3.  If you want to review the previous step of the algorithm execution, please click the left arrow. 
@@ -204,4 +206,3 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 The software is provided “as is”, without warranty of any kind, expressed or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and non-infringement. In no event shall the authors or copyright holders be liable for any claim, damages, or other liability, whether in an action of contract, tort or otherwise, arising from, out of, or in connection with the software or the use or other deadlines in the software. 
- 
