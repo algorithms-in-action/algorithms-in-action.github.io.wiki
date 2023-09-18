@@ -2,11 +2,15 @@ This page will introduce the project version history and its contributors from t
 
 ## 2023.07 - 2023.11
 
-This version AIA completed the upgrade of the project, fixed some display issues on the interface, and added the XX algorithm.
+**Summary:** This version of AIA completed the upgrade of the project, fixed some display issues on the interface, added the XX algorithm, reorganized the project's wiki and added a version history page.
 
 ### Contributor Records
 
-Name (Contact Info): Scope
+```markdown
+Name (Contact Info): Role - Scope 1
+```
+
+Simon Chen (ziyuanc2@student.unimelb.edu.au): Project Intern - Maintained the sustainable development of the project
 
 ## 2021.07 - 2021.11
 
