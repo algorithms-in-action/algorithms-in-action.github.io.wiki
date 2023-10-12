@@ -1,13 +1,13 @@
 # Algorithm In Action (AIA) - Algorithm Visualiser
 
-## Table of content
+## Table of contents
 
 1. [Introduction](#introduction)
-2. [For Administrators](#for-administrators)
+2. [For Users](#for-users)
+3. [For Administrators](#for-administrators)
+4. [For Developers](#for-developers)
+5. [For Educators](#for-educators)
 
-3. [For Developers](#for-developers)
-
-4. [For Users](#for-users)
 
 ## Introduction
 
@@ -15,7 +15,12 @@ Welcome to Algorithms In Action!
 
 This wiki is primarily used to introduce how personnel in different roles should use the AIA project.
 
-Here is the [entry](https://algorithms-in-action.github.io) for the algorithm visualiser.
+Here is the [link](https://algorithms-in-action.github.io) for running the algorithm visualiser
+using the github server.
+
+## For Users
+
+As a user (or anyone else just starting out), you might want to understand how to use this algorithm visualization software. For more details, please refer to [[this page|For Users]].
 
 ## For Administrators
 
@@ -25,11 +30,8 @@ As an administrator, you might want to learn how to modify certain text displaye
 
 As a developer, you might want to understand the development process of the project framework and the actual algorithms. You may also be interested in learning how pseudocode should be written. For more details, please refer to [[this page|For Developers]].
 
-## For Users
+## For Educators
 
-As a user, you might want to understand how to use this algorithm visualization software. For more details, please refer to [[this page|For Users]].
-
-
-
-
+As an educator, you might want to use AIA for your students or help build animations for other
+algorithms. For more details, please refer to [[this page|For Educators]].
 
