@@ -20,5 +20,7 @@
     - [[Development Manual]]
 
 5. [[For Educators]]
-  
+
+    - [[Quick Text Edit]]
+
     - [[Pseudocode Format]]
