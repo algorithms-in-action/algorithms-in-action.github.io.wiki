@@ -15,8 +15,9 @@ Welcome to Algorithms In Action!
 
 This wiki is primarily used to introduce how personnel in different roles should use the AIA project.
 
-Here is the [link](https://algorithms-in-action.github.io) for running the algorithm visualiser
-using the github server.
+Here is the [link](https://dev-aia.vercel.app/) to run the algorithm
+visualiser on your browser (hosted on Vercel; the github hosting is
+currently broken for some unknown reason).
 
 ## For Users
 
