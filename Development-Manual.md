@@ -57,7 +57,11 @@ Panel js files: Reaction component for panel implementation.
 
 ### 1.  How to add a new algorithm.
 
-**(To illustrate, let’s use a sorting algorithm named test as an example)**
+**Note: it is strongly advised you create a new repository branch for
+development of the new algorithm before making any code changes.**
+
+To illustrate adding a new algorithm, let’s use a sorting algorithm
+named test as an example.
 
 1.  Go to ‘ src/algorithms/controllers ’, and add a new-algorithm.js under this folder. (for example, Test.js)
 
