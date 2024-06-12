@@ -107,23 +107,26 @@ named test as an example.
 
 <img src=" img/dev/img1-11.png" width="300" >
 
-12.  Go to src/algorithms/index.js
+12.  Go to src/algorithms/instructions/index.js and add an exported
+definition of TestInstruction.
+
+13.  Go to src/algorithms/index.js
 
 <img src=" img/dev/img1-12.png" width="300" >
 
-13.  Add the new algorithm in the const ‘algorithms’ by the following format.
+14.  Add the new algorithm in the const ‘algorithms’ by the following format.
 (The parameter ‘name’ is the title of this algorithm page.)
 (The parameters explanation, param, extraInfo, pseudocode, and controller are the files that we built at 1.3, 1.7, 1.5, 1.10, and 1.1)
 
 <img src=" img/dev/img1-13.png" width="300" >
 
-14.  Set the controller and pseudocode use the format
+15.  Set the controller and pseudocode use the format
 mode-name: Pseudocode. Pseudocode file’s name of this algorithm(build in 1.9)
 mode-name: Controller. Controller file’s name of this algorithm(build in 1.1)
 
 <img src=" img/dev/img1-14.png" width="300" >
 
-15.  Set the category value as the category’s name( for example, sorting)
+16.  Set the category value as the category’s name( for example, sorting)
 
 <img src=" img/dev/img1-15.png" width="300" >
 
