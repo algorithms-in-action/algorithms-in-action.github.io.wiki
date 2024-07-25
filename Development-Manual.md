@@ -61,7 +61,14 @@ Panel js files: Reaction component for panel implementation.
 development of the new algorithm before making any code changes.**
 
 To illustrate adding a new algorithm, let’s use a sorting algorithm
-named test as an example.
+named test as an example. It can be a good strategy to pick an existing
+algorithm which has some similarities with the new algorithm and
+essentially clone it with a new name, then edit it to convert it to the
+new algorithm. That way you can start with working code rather than a
+blank state.  However, note that some algorithms are not coded in the
+simplest and most elegant style.  It is worthwhile looking at the heap
+sort code (which was the first algorithm developed) and the
+documentation below.
 
 1.  Go to ‘ src/algorithms/controllers ’, and add a new-algorithm.js under this folder. (for example, Test.js)
 
@@ -114,9 +121,12 @@ definition of TestInstruction.
 
 <img src=" img/dev/img1-12.png" width="300" >
 
-14.  Add the new algorithm in the const ‘algorithms’ by the following format.
-(The parameter ‘name’ is the title of this algorithm page.)
-(The parameters explanation, param, extraInfo, pseudocode, and controller are the files that we built at 1.3, 1.7, 1.5, 1.10, and 1.1)
+14.  Add the new algorithm in the const ‘allalgs’ by the following format.
+The parameter ‘name’ is the title of this algorithm;
+the parameters explanation, param, extraInfo, pseudocode, and controller are the files that we built at 1.3, 1.7, 1.5, 1.10, and 1.1.
+If the flag noDeploy is set to true, the code for the algorithm will be
+included but the algorithm will not be included in the index,
+essentially making it invisible.
 
 <img src=" img/dev/img1-13.png" width="300" >
 
@@ -130,7 +140,7 @@ mode-name: Controller. Controller file’s name of this algorithm(build in 1.1)
 
 <img src=" img/dev/img1-15.png" width="300" >
 
-(`**NOTE**`: If you want to add an algorithm in a new category, you only need to put the new category’s name in the parameter category, then the new category will be created automatically)
+If you want to add an algorithm in a new category, you only need to put the new category’s name in the parameter category, then the new category will be created automatically.
 
 ### 2.  How to add a brief description of the new algorithm.
 
@@ -155,6 +165,8 @@ mode-name: Controller. Controller file’s name of this algorithm(build in 1.1)
 ### 4.  How to add a new animation.
 
 We provide many methods here to help you create a graph in 'src/components/DataStructures/Graph/GraphTracer.js.'
+See also 'src/algorithms/parameters/helpers/MatrixParam.js' and
+'src/algorithms/parameters/helpers/EuclideanMatrixParams.js.'
 The methods show here:
 
 *  **How to draw a graph**
