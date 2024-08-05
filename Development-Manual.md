@@ -553,7 +553,13 @@ used when the parameter input accepts a list of numbers
 
 **MatrixParam**
 
-used when the parameter input accepts a list of lists of numbers (a matrix)
+used when the parameter input accepts a list of lists of numbers (a matrix),
+typically used for representing graphs using an edge matrix
+
+**EuclideanMatrixParam**
+
+used for input of graphs where each node has specified X,Y coordinates
+(input can be via lists of coordinates and edges or via matrices)
 
 Based on the algorithms, you could choose which Param component to use. For example, for heap sort, a list of numbers need to sort, so use ListParam; for graph algorithms like Prim’s, a search will be done on a graph, therefore enters an adjacency matrix to define the graph.
 
@@ -563,7 +569,7 @@ Based on the algorithms, you could choose which Param component to use. For exam
 
 (For example, for heap sort, the user enters a list of numbers that needs to sort, the handleDefaultSubmit function checks if the list is valid, then uses the list to dispatch the heap sort algorithm. If the input is invalid, then an error message will prompt, and no algorithm will be run.)
 
-*  For **MatrixParam**, this default function is temporarily called handleSearch, which implements the similar logic as the other handle functions do. It parses and checks the validity of the matrix, and then uses the matrix data to run graph algorithms.
+*  For **MatrixParam** and **EuclideanMatrixParam**, this default function is temporarily called handleSearch, which implements the similar logic as the other handle functions do. It parses and checks the validity of the matrix, and then uses the matrix data to run graph algorithms.
 
 3.  Write your own handle function
 
