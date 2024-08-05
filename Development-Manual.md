@@ -102,6 +102,11 @@ documentation below.
 
 <img src=" img/dev/img1-8.png" width="300" >
 
+Note that for non-trivial parameter files the HTML will have one or more
+parameter blocks and they will have a 'name' that must match the key used
+for the algorithm where is it listed in src/algorithms/index.js (see 1.14 and
+the example in 7.6).
+
 9.  Export the new file in src/algorithms/parameters/index.js.
 
 <img src=" img/dev/img1-9.png" width="300" >
@@ -121,11 +126,15 @@ definition of TestInstruction.
 
 <img src=" img/dev/img1-12.png" width="300" >
 
-14.  Add the new algorithm in the const ‘allalgs’ by the following format.
-The parameter ‘name’ is the title of this algorithm;
-the parameters explanation, param, extraInfo, pseudocode, and controller are the files that we built at 1.3, 1.7, 1.5, 1.10, and 1.1.
-If the flag noDeploy is set to true, the code for the algorithm will be
-included but the algorithm will not be included in the index,
+14.  Add the new algorithm in the const ‘allalgs’ by the format below.
+Note the *key* for each algorithm must be unique and (for non-trivial
+parameter files), it must match the *name* of parameter blocks
+returned by the parameter function of 1.8.
+The fields explanation, param, extraInfo, pseudocode, and controller are the
+files that we built at 1.3, 1.7, 1.5, 1.10, and 1.1.
+The field ‘name’ is the title of this algorithm as displayed for the user.
+If the field noDeploy is supplied and set to true, the code for the algorithm
+will be included but the algorithm will not be included in the index,
 essentially making it invisible.
 
 <img src=" img/dev/img1-13.png" width="300" >
@@ -604,6 +613,11 @@ Some basic components you may reuse:
 6.  Write the HTML item under return.
 
 <img src=" img/dev/img7-4.png" width="400" >
+
+Note the 'name' here, "transitiveClosure", must match the key for this
+algorithm in the definition of 'allalgs' in src/algorithms/index.js.
+When parameters are changed by the user, the algorithm must be re-run with
+the new parameter values.
 
 
 ### 8.  How to add new themes (Use test theme as an example)
