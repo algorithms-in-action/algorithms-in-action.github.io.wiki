@@ -127,6 +127,8 @@ definition of TestInstruction.
 <img src=" img/dev/img1-12.png" width="300" >
 
 14.  Add the new algorithm in the const ‘allalgs’ by the format below.
+(*Sadly, the system has been modified so the algorithm must now be added in
+several places; we hope to rectify this soon.*)
 Note the *key* for each algorithm must be unique and (for non-trivial
 parameter files), it must match the *name* of parameter blocks
 returned by the parameter function of 1.8.

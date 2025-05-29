@@ -197,3 +197,21 @@ students have a "bottom up" learning style, where the first thing they
 do is expand everything, and if the fully expanded version is not too
 long it may help these students especially.
 
+`Avoid the "billion dollar mistake"`: Tony Hoare invented pointers that
+can be dereferenced and null pointers, that can't be dereferenced.
+He later acknowledged null pointers were a big mistake. Even if you
+and your students work with programming languages that have explicit
+dereferencing and null pointers, pseudocode is better without them. For
+example, refer to empty trees and trees that have a (root) key and
+two subtrees, not null pointers and pointers to records that have
+three fields.  How we create a new single-node tree containing a
+given key can be described in an explanation if needed but is best
+not expanded into pseudocode that mentions allocating a new record,
+initialising the fields and returning a pointer to the record. Ideally,
+all the pseudocode should be able to be translated into a programming
+language that has good support for algebraic data types, where pointers
+and dereferencing are generally hidden in the implementation but not
+exposed in the source code.  The AVL tree code is an example that works
+beautifully. A previous version made a distinction between nodes (records)
+and trees (pointers) and had multiple aspects that were quite messy.
+
