@@ -168,7 +168,7 @@ in two dimensions, the convex hull is the smallest convex polygon that
 contains all points. If you think of each point being a nail sticking
 out of a board, the algorithm is analogous to tying a string to the
 leftmost nail, pulling the string tight and wrapping it around the
-collection of nails until it touches reaches the leftmost nail again.
+collection of nails until it reaches the leftmost nail again.
 In three dimensions it is like wrapping paper around the points, hence
 "gift wrapping".  There are optimisations to this algorithm and several
 other more efficient convex hull algorithms that could be tackled.
