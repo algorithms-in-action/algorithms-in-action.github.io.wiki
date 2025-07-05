@@ -146,7 +146,7 @@ elements. Extending it to support lists seems like the best solution.
 Exactly how the algorithm is visualised will be determined in consultaion
 with the clients, who have some ideas but these may change as prototypes
 are developed.  For example, a key operation in mergesort is merging two
-sorted lists **L* and **R** to form a new list **M**. The two input lists
+sorted lists **L** and **R** to form a new list **M**. The two input lists
 could each be displayed horizontally, one above the other. All arrows
 would point to the right. As the merge operation proceeds, the list cells
 could remain in the same positions but the arrows and labels such as **L**
