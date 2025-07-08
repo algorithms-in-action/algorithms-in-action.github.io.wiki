@@ -24,15 +24,17 @@ depending on progress through the semester they may be extended.  Students
 participating in these projects will be contributing to a good open-source
 teaching and learning tool while getting valuable software engineering
 experience.  We have had excellent feedback from previous groups who have
-made contributions to AIA.  As clients, we need to have good communication
-with all groups.  In developing algorithm animations we don't always have a
-precise idea of what will work best at the outset - often it is good to
-see a prototype and then give feedback on how it can be improved. There
+made contributions to AIA.
+As clients, we expect to have good communication with all groups.
+In developing algorithm animations we don't always have a precise idea
+of what will work best at the outset - it often works best for the team
+to develop a prototype that we can give feedback on, before proceeding
+on to further development.  There
 are also some aspects we want control over, such as the details of the
 pseudocode, so some changes must only be done with our explicit consent.
-Finally, we want multiple projects to be merged into a single
-AIA version by the end of semester, so the way things are coordinated
-in the AIA github repository throughout the semester is important.
+All the team projects will need to be merged into a single AIA version
+before the end of the semester, so the way things are coordinated in
+the AIA github repository throughout the semester is important.
 
 ## Project 1: Global Issues
 
@@ -72,7 +74,7 @@ outputs unix commands to create files, append to files and instructions
 about what code to add to other files, allowing lots of copy and paste
 rather than tedious typing.  This prototype should be completed.
 
-### Algorithm menus
+### Main page algorithm menus
 
 The main AIA page has a list of algorithms, divided into categories, but
 depending on the window size and font size, some may not be visible. This
@@ -87,9 +89,9 @@ The way colors have been implemented in AIA has changed over time to
 improve flexibility (eg, color choice) and consistency (eg, between
 colors of array elements, graph/tree nodes and edges). Some primitives
 have been added for flexible coloring of arrays and similar primitives
-should be implemented for graphs. It may be worthwhile retro-fitting
+should be implemented for graphs. Retro-fitting
 the more flexible primitives to existing animation code and deleting
-some legacy code.
+some legacy code is also desirable.
 
 A second issue is the choice of different color palettes supported in
 AIA. The intention is for AIA to be accessible to those with different
@@ -100,7 +102,7 @@ should not be the case.
 
 ### Specialised URLs
 
-AIA uses specialised URLS to allowing links to a particular algorithm with
+AIA supports specialised URLS to allowing links to a particular algorithm with
 particular input.  However, not all options etc can be specified with
 URLS, similarly for the step of the algorithm execution and expansion
 of pseudocode.  It would be desirable to extend the URL mechanism to
@@ -145,29 +147,14 @@ version of merge sort. There should also be consideration of how the
 code could be used or adapted to other linked list algorithms (some of
 which may also be completed in this project).
 
-### Prototype merge sort for lists
-
-AIA has a prototype of merge sort for lists implemented (it doesn't
-appear in the menus but can be found from the main page via the search
-function). The pseudocode is written so it is independent of the way lists
-are represented, and should not be changed in this project.  Some steps of
-the execution are not animated and these need to be filled in.  However,
-the main job is to change the way lists are visualised.  In the prototype,
-lists are represented using two arrays: one for the data (the head of each
-list) and another for the "next pointers" (the tail of each list). Thus
-**head[i]** together with **tail[i]** represent the two components of a
-single list cell.  Instead of a pointer to a list cell we use the index
-of the arrays that represents the next list cell (so the integer **i**
-represents a pointer to the list cell described above). Empty lists are
-represented by "Null".
-
 ### Preferred visualisation of linked lists
 
-Linked lists are better represented by either some symbol that represents
+Linked lists are best represented by either some symbol that represents
 the empty list or an arrow that points to a box that is divided into
-two parts (or two boxes that are joined). The first will contain the
-list elements and the second will contain the empty list symbol or
-an arrow to the next list cell. AIA contains a module that implements
+two parts (or two boxes that are joined), representing a list cell.
+The first part/box will contain a list element (the head of the list)
+and the second will contain the empty list symbol or an arrow pointing to
+the next list cell (the tail of the list). AIA has a module that implements
 graphs, including various forms of trees, and this has similar visual
 elements. Extending it to support lists seems like the best solution.
 
@@ -176,7 +163,7 @@ elements. Extending it to support lists seems like the best solution.
 Exactly how the algorithm is visualised will be determined in consultaion
 with the clients, who have some ideas but these may change as prototypes
 are developed.  For example, a key operation in mergesort is merging two
-sorted lists **L* and **R** to form a new list **M**. The two input lists
+sorted lists **L** and **R** to form a new list **M**. The two input lists
 could each be displayed horizontally, one above the other. All arrows
 would point to the right. As the merge operation proceeds, the list cells
 could remain in the same positions but the arrows and labels such as **L**
@@ -185,6 +172,24 @@ but not the data in list cells). Arrows may then point right, up, down or
 diagonally. At the end of the merge operation the resulting list **M**
 could be re-rendered horizontally for clarity, with all arrows pointing
 to the right again.
+
+### Existing merge sort animation for lists
+
+AIA has a prototype of merge sort for lists implemented (it doesn't
+appear in the menus but can be found from the main page via the search
+function). Some steps of
+the execution are not animated and these need to be filled in.  However,
+the main job is to change the way lists are visualised.  In the prototype,
+lists are represented using two arrays: one for the data (the head of each
+list) and another for the "next pointers" (the tail of each list). Thus
+**head[i]** together with **tail[i]** represent the two components of a
+single list cell.  Instead of a pointer to a list cell we use the index
+of the arrays that represents the next list cell (so the integer **i**
+represents a pointer to the list cell described above). Empty lists are
+represented by "Null". The pseudocode is written so it is independent of
+the way lists are represented and it should remain unchanged in this
+project.  We just want the dual arrays replaced by arrows and boxes
+representing pointers and list cells, respectively.
 
 
 
@@ -219,7 +224,10 @@ other algorithms.
 
 AIA has several sorting algorithm animations but is missing animations
 for the simpler sorting algorithms.  We would like to see new animations
-for both insertion sort and selection sort.  Additionally, if there are
+for at least insertion sort and selection sort.  We have pseudocode for each
+of these algorithms but would like animations. The look of the
+animations should be guided by the style used in other AIA sorting
+animations. Additionally, if there are
 some ways in which algorithmic complexity could be illustrated better
 to AIA users, that would be of great benefit.
 
