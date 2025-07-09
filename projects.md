@@ -1,3 +1,5 @@
+# tinyurl.com/AIA-projects
+---
 # Algorithms in Action Projects
 
 Here we describe possible projects for extending the [Algorithms in
@@ -220,14 +222,23 @@ movement between two different edge positions). If this could be
 implemented it would be beneficial and could also be retro-fitted to
 other algorithms.
 
-## Project 5: Simple sorting algorithms
+## Project 5: Other sorting algorithms
 
-AIA has several sorting algorithm animations but is missing animations
-for the simpler sorting algorithms.  We would like to see new animations
-for at least insertion sort and selection sort.  We have pseudocode for each
-of these algorithms but would like animations. The look of the
+AIA has several sorting algorithm animations.  Some of these could be
+enhanced and animations for some some simpler sorting algorithms could
+be added.
+
+Top-dowm merge sort is a doubly recursive algorithm and the
+current animation has a very simple textual visualisation of the stack.
+Both quicksort and radix exchange sort have similar recursive structure
+and the AIA animations have graphical stack visualisations. Having
+similar graphical visualisations for all three algorithms is desirable.
+
+We would also like to see new animations for other sorting algorithms
+such as insertion sort and selection sort.  We have pseudocode for
+both these algorithms but would like animations. The look of the
 animations should be guided by the style used in other AIA sorting
-animations. Additionally, if there are
-some ways in which algorithmic complexity could be illustrated better
-to AIA users, that would be of great benefit.
+animations. Additionally, if there are some ways in which algorithmic
+complexity could be illustrated better to AIA users, that would be of
+great benefit.
 
