@@ -17,7 +17,7 @@ detail. Animation and explanations are controlled in coordinate fashion,
 becoming correspondingly more detailed as the pseudocode is expanded.
 
 The current implementation is primarily written in JavaScript, using
-the popular Node.js/React framework. It has been coded primarily
+the popular Node.js/React framework. Most of the code been written
 by students over several years and more recently Lee Naish has
 done some coding also.  It is open-source with the code in a [github
 repository](https://github.com/algorithms-in-action/algorithms-in-action.github.io).
@@ -198,7 +198,7 @@ representing pointers and list cells, respectively.
 ## Project 4: Convex Hull
 
 Currently AIA has no geometric algorithm animations. This project will
-add an animation of a two dimensional convex hull algorithm animation (or
+add an animation of a two dimensional convex hull algorithm (or
 more if time permits), which is particularly amenable to visualisation:
 the "Jarvis March" or "gift wrapping" algorithm.  Given a set of points
 in two dimensions, the convex hull is the smallest convex polygon that
