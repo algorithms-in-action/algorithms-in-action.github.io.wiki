@@ -228,7 +228,7 @@ AIA has several sorting algorithm animations.  Some of these could be
 enhanced and animations for some some simpler sorting algorithms could
 be added.
 
-Top-dowm merge sort is a doubly recursive algorithm and the
+Top-down merge sort is a doubly recursive algorithm and the
 current animation has a very simple textual visualisation of the stack.
 Both quicksort and radix exchange sort have similar recursive structure
 and the AIA animations have graphical stack visualisations. Having
