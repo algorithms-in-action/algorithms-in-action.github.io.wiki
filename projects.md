@@ -38,7 +38,7 @@ All the team projects will need to be merged into a single AIA version
 before the end of the semester, so the way things are coordinated in
 the AIA github repository throughout the semester is important.
 
-## Project 1: Global Issues ([[more details/updates|proj GI]])
+## Project 1: Global Issues ([[more details/updates|Project GI]])
 
 This project addresses several desirable enhancements to AIA that affect
 multiple algorithms. Some are related to making future development of the
@@ -110,7 +110,7 @@ URLS, similarly for the step of the algorithm execution and expansion
 of pseudocode.  It would be desirable to extend the URL mechanism to
 specify more information.
 
-## Project 2: Binary search tree variants
+## Project 2: Binary search tree variants ([[more details/updates|Project BST]])
 
 Currently AIA has an animation of an iterative coding of binary search
 trees and a recursive coding of AVL trees (a form of self-balancing
@@ -140,7 +140,7 @@ The current iterative BST animation may also require some minor
 modifications to make it look as similar as possible to the other
 BST/AVL algorithms.
 
-## Project 3: Linked list merge sort
+## Project 3: Linked list merge sort ([[more details/updates|Project ListMS]])
 
 Currently AIA has algorithm animations that visualise arrays, various
 forms of trees and graphs but none that visualise linked lists. This
@@ -195,7 +195,7 @@ representing pointers and list cells, respectively.
 
 
 
-## Project 4: Convex Hull
+## Project 4: Convex Hull (currently no takers)
 
 Currently AIA has no geometric algorithm animations. This project will
 add an animation of a two dimensional convex hull algorithm (or
@@ -222,7 +222,7 @@ movement between two different edge positions). If this could be
 implemented it would be beneficial and could also be retro-fitted to
 other algorithms.
 
-## Project 5: Other sorting algorithms
+## Project 5: Other sorting algorithms ([[more details/updates|Project Sorts]])
 
 AIA has several sorting algorithm animations.  Some of these could be
 enhanced and animations for some some simpler sorting algorithms could
