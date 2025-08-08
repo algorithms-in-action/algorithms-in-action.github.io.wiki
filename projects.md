@@ -38,7 +38,7 @@ All the team projects will need to be merged into a single AIA version
 before the end of the semester, so the way things are coordinated in
 the AIA github repository throughout the semester is important.
 
-## Project 1: Global Issues
+## Project 1: Global Issues ([[more details/updates|proj GI]])
 
 This project addresses several desirable enhancements to AIA that affect
 multiple algorithms. Some are related to making future development of the
