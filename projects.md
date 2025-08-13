@@ -195,7 +195,7 @@ representing pointers and list cells, respectively.
 
 
 
-## Project 4: Convex Hull (currently no takers)
+## Project 4: Convex Hull ([[more details/updates|Project ConvHull]])
 
 Currently AIA has no geometric algorithm animations. This project will
 add an animation of a two dimensional convex hull algorithm (or
