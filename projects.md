@@ -4,7 +4,7 @@
 
 Here we describe possible projects for extending the [Algorithms in
 Action](https://dev-aia.vercel.app/mainmenu) algorithm animation system
-in semester 2, 2025,
+in semester 2, 2026,
 with the clients [Lee Naish](https://lee-naish.github.io/) and Linda
 Stern.  AIA was developed for the purposes of teaching computer science
 algorithms.  It features textual explanations, animation and pseudocode,
