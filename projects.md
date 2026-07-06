@@ -55,9 +55,10 @@ One challenge in the Splay Tree animation will be visualizing how local rotation
 change in the structure of the tree. 
 
 In developing this module, we would like the insertion and search functions to be combined so that they can
-be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms.  Once 
+be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms. Ideally there will
+be an input mode such that insert and search (ad later deletion) can be interleaved, as in the Hashing module. Once 
 the Splay Tree module has been completed with the combined insert/search, this facility should be 
-incorporated into the existing Binary Search, AVL, and 2-3-4 Tree modules.
+incorporated into the other existing search modules (BST, AVL, and 2-3-4).
 
 Additionally, we would like to start incorporating deletion into the tree data structures.  As deletion 
 from a Splay Tree might be complicated, we propose starting with deletion from a Binary Search Tree.
@@ -69,16 +70,26 @@ from a Splay Tree might be complicated, we propose starting with deletion from a
 
 
 
-## Project 3: Linked list merge sort ([[more details/updates|Project ListMS]])
+## Project 2: Linked list merge sort
 
-Currently AIA has algorithm animations that visualise arrays, various
-forms of trees and graphs but none that visualise linked lists. This
-project will add linked list visualisation to AIA, initially using a
-version of merge sort. There should also be consideration of how the
+Currently AIA has algorithm animations with well-developed visualisation for
+arrays, various
+forms of trees and graphs, but the visualisation of linked lists in linked-list mergesort
+is rudimentary. 
+
+This
+project will develop the linked list visualisation already present in linked list mergesort,
+with consideration of how the
 code could be used or adapted to other linked list algorithms (some of
 which may also be completed in this project).
 
+
+### This next bit is from last year -- Lee, do you want to review and update it, based on
+the work already done on the linked-list mergesort, specify what 's still to be done?
+
 ### Preferred visualisation of linked lists
+### I'm not sure we need this, since there is already a visualisation.  I have left it intact
+for now, so the relevant parts can be rescued  for the update.
 
 Linked lists are best represented by either some symbol that represents
 the empty list or an arrow that points to a box that is divided into
