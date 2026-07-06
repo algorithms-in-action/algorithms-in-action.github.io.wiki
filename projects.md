@@ -57,7 +57,7 @@ change in the structure of the tree.
 In developing this module, we would like the insertion and search functions to be combined so that they can
 be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms.  Once 
 the Splay Tree module has been completed with the combined insert/search, this facility should be 
-incorporated into the existing binary search, AVL, and 2-3-4 trees.
+incorporated into the existing Binary Search, AVL, and 2-3-4 Tree modules.
 
 Additionally, we would like to start incorporating deletion into the tree data structures.  As deletion 
 from a Splay Tree might be complicated, we propose starting with deletion from a Binary Search Tree.
