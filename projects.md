@@ -133,37 +133,9 @@ the way lists are represented and it should remain unchanged in this
 project.  We just want the dual arrays replaced by arrows and boxes
 representing pointers and list cells, respectively.
 
+### put in some leeway for including other sorting algorithsms?
 
-
-## Project 4: Convex Hull ([[more details/updates|Project ConvHull]])
-
-Currently AIA has no geometric algorithm animations. This project will
-add an animation of a two dimensional convex hull algorithm (or
-more if time permits), which is particularly amenable to visualisation:
-the "Jarvis March" or "gift wrapping" algorithm.  Given a set of points
-in two dimensions, the convex hull is the smallest convex polygon that
-contains all points. If you think of each point being a nail sticking
-out of a board, the algorithm is analogous to tying a string to the
-leftmost nail, pulling the string tight and wrapping it around the
-collection of nails until it touches reaches the leftmost nail again.
-In three dimensions it is like wrapping paper around the points, hence
-"gift wrapping".  There are optimisations to this algorithm and several
-other more efficient convex hull algorithms that could be tackled.
-
-### Visualisation in AIA
-
-We anticipate the existing AIA modules for visualising graphs will be
-sufficient for animating conxex hull algorithms with little or no
-modifications. The points can be depicted by graph nodes and the string
-can be depicted by graph edges. We may want to adjust the size of nodes
-and write new code to generate random inputs to the algorithm.  Also,
-AIA animations currently do not do "tweening" for graph edges (smooth
-movement between two different edge positions). If this could be
-implemented it would be beneficial and could also be retro-fitted to
-other algorithms.
-
-## Project 5: Other sorting algorithms ([[more details/updates|Project Sorts]])
-
+(from last year):
 AIA has several sorting algorithm animations.  Some of these could be
 enhanced and animations for some some simpler sorting algorithms could
 be added.
@@ -173,6 +145,22 @@ current animation has a very simple textual visualisation of the stack.
 Both quicksort and radix exchange sort have similar recursive structure
 and the AIA animations have graphical stack visualisations. Having
 similar graphical visualisations for all three algorithms is desirable.
+
+## Project 3: Digital Search Trees and Tries
+
+digital methods -- advantages
+strings, varuable length
+ 
+challenge: good visualisation to take out the bist, and also to allow for different radix.
+See Digital Sorting modules for inspiration, but note, these are probably not the best visualisation. 
+
+### Visualisation in AIA
+
+
+
+
+
+
 
 We would also like to see new animations for other sorting algorithms
 such as insertion sort and selection sort.  We have pseudocode for
