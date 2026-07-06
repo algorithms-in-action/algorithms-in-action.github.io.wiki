@@ -148,6 +148,8 @@ similar graphical visualisations for all three algorithms is desirable.
 
 ## Project 3: Digital Search Trees and Tries
 
+## 6PM Tuesday -- add a bit of general background for digital methods
+
 digital methods -- advantages
 strings, varuable length
  
