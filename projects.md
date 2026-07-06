@@ -41,25 +41,26 @@ the AIA github repository throughout the semester is important.
 
 ## Project 1: Splay trees
 
-Currently AIA has modules showing insertion and search into a few different tree-based data structures:
-binary search (iterative and recursive codings) and two balanced trees -- the AVL tree (recursive coding) 
-and the 2-3-4 tree.
+Currently AIA has modules showing insertion and search using a few different tree-based data structures:
+Binary Search Tree (iterative and recursive codings) and two balanced trees -- the AVL Tree (recursive coding) 
+and the 2-3-4 Tree.
 
 We would like to add a module for the Splay Tree, a self-adjusting binary search tree.  The Splay Tree
-adjusts its structure at each data item access, using the rotation operation. Since code for the 
-rotation operation has already been developed for AVL trees, it is expected that 
-the Splay Tree module can be built relying on existing code for binary search trees and for AVL trees.
+adjusts its structure at each data item access (insert or search), using the rotation operation. Since code for the 
+rotation operation has already been developed for AVL trees, and the basic structure of the Splay Tree is a
+binary search tree, it is expected that 
+the Splay Tree module can be built relying on and modifying existing code for Binary Search Trees and AVL trees.
 
-One challenge in the animation will be visualizing how local rotations propagate to produce an overall 
+One challenge in the Splay Tree animation will be visualizing how local rotations propagate to produce an overall 
 change in the structure of the tree. 
 
-In developing this module, we would like to combine the insertion and search functions so that they can
+In developing this module, we would like the insertion and search functions to be combined so that they can
 be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms.  Once 
 the Splay Tree module has been completed with the combined insert/search, this facility should be 
 incorporated into the existing binary search, AVL, and 2-3-4 trees.
 
 Additionally, we would like to start incorporating deletion into the tree data structures.  As deletion 
-from a Splay Tree might be complicated, we propose starting with deletion from a binary search tree.
+from a Splay Tree might be complicated, we propose starting with deletion from a Binary Search Tree.
 
 
 
