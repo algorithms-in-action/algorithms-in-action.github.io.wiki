@@ -41,33 +41,32 @@ the AIA github repository throughout the semester is important.
 
 ## Project 1: Splay trees
 
-Currently AIA has an animation of an iterative coding of binary search
-trees and a recursive coding of AVL trees (a form of self-balancing
-binary search tree).  We would like to extend the coverage of BSTs in AIA.
+Currently AIA has modules showing insertion and search into a few different tree-based data structures:
+binary search (iterative and recursive codings) and two balanced trees -- the AVL tree (recursive coding) 
+and the 2-3-4 tree.
 
-### Improving the AVL tree animation
+We would like to add a module for the Splay Tree, a self-adjusting binary search tree.  The Splay Tree
+adjusts its structure at each data item access, using the rotation operation. Since code for the 
+rotation operation has already been developed for AVL trees, it is expected that 
+the Splay Tree module can be built relying on existing code for binary search trees and for AVL trees.
 
-The current AVL tree animation is good (it was devloped by a student
-team in 2024 and has been refined somewhat since) but could be improved
-further.  Specifically, we think the way certain components of the tree
-are highlighted is worth revisiting and the way the animation helps
-users understand the recursion could be improved. It is likely some
-prototyping will be required in order to get the best outcomes.
+One challenge in the animation will be visualizing how local rotations propagate to produce an overall 
+change in the structure of the tree. 
 
-### Recursive BST animation
+In developing this module, we would like to combine the insertion and search functions so that they can
+be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms.  Once 
+the Splay Tree module has been completed with the combined insert/search, this facility should be 
+incorporated into the existing binary search, AVL, and 2-3-4 trees.
 
-We would like a new animation BSTs that uses a recursive coding. The
-relationship with AVL trees should be emphasised - the AVL tree insertion
-algorithm is essentially recursive BST insertion code with a couple of
-steps added at the end. The look of the two animations (including the
-pseudocode) should be as similar as possible.  Also, a good visualisation
-of recursion for a simple algorithm would be beneficial.
+Additionally, we would like to start incorporating deletion into the tree data structures.  As deletion 
+from a Splay Tree might be complicated, we propose starting with deletion from a binary search tree.
 
-### Iterative BST animation
 
-The current iterative BST animation may also require some minor
-modifications to make it look as similar as possible to the other
-BST/AVL algorithms.
+
+
+
+
+
 
 ## Project 3: Linked list merge sort ([[more details/updates|Project ListMS]])
 
