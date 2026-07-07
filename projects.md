@@ -146,15 +146,24 @@ Both quicksort and radix exchange sort have similar recursive structure
 and the AIA animations have graphical stack visualisations. Having
 similar graphical visualisations for all three algorithms is desirable.
 
-## Project 3: Digital Search Trees and Tries
+## Project 3: Radix Search: Digital Search Trees and Tries
 
-## 6PM Tuesday -- add a bit of general background for digital methods
+While many searching algorithms rely on comparison of the *whole* key to be inserted or searched for with the *whole* keys
+of items already in the data structure, 
+radix search methods examine the search keys *one small piece at a time*.  The small piece can be a single bit, or can be 
+a few bits.  
 
-digital methods -- advantages
-strings, varuable length
- 
-challenge: good visualisation to take out the bist, and also to allow for different radix.
-See Digital Sorting modules for inspiration, but note, these are probably not the best visualisation. 
+Radix methods provide an easy way to handle variable-length keys, and provide reasonable worst-case performance without
+the complications of balanced trees. 
+
+**Digital search trees** are similar to binary trees, but branching occurs based on the specific bits of the key (e.g. using the first bit at the root, the second bit at the next level, *etc.*) rather than the whole key. 
+
+
+We require an AIA module for Digital Search Trees, which can be constructed largely from code already in the modules for Binary Search Tree,
+Most Significant Digit Radix Sort, and Straight Radix Sort.  The visualisations in these modules are not necessarily the best, however, so
+part of the brief for this team is to develop better visualisations, in consultation with the clients.  As much as possible, this team should liase with the team allocated to Project 1, to incorporate the facility they are building to combine the insert and search functions.
+
+
 
 ### Visualisation in AIA
 
