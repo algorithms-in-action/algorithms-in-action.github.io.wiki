@@ -88,7 +88,7 @@ We require an AIA module for Digital Search Trees, which can be constructed larg
 Most Significant Digit Radix Sort, and Straight Radix Sort.  The visualisations in these modules are not necessarily the best, however, so
 part of the brief for this team is to develop better visualisations, in consultation with the clients.  As much as possible, this team should liase with the team allocated to Project 1, to incorporate the facility they are building to combine the insert and search functions.
 
-The structure of the Digital Search Tree depends on the order in which keys are inserted.   Therefore a drawback of Digital Search Trees is that there is no straighforward way to retrieve the items in the data structure.  Consider, for example, successive insertion of the keys A [00001 in a 5-bit representation], S [10011], E [00101], and C [00011]. The Digital Search Tree will have the following structure:
+The structure of the Digital Search Tree depends on the order in which keys are inserted.   Therefore a drawback of Digital Search Trees is that there is no straighforward way to retrieve the items in the data structure in sorted order.  Consider, for example, successive insertion of the keys A [00001 in a 5-bit representation], S [10011], E [00101], and C [00011]. The Digital Search Tree will have the following structure:
 
                              A 00001
                             /       \
