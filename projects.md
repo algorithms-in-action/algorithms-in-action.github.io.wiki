@@ -99,7 +99,7 @@ The structure of the Digital Search Tree depends on the order in which keys are 
 Note that E and S fall on either side of the root A, by virtue of their first bit being 0 and 1, respectively, even though both E and S are larger than A.  Thus a traversal will not give the keys in sorted order.  What is the structure of the tree if the keys are inserted in the order S, A, E, C?
 Another drawback of Digital Search Trees is the possibility of long "stick"-like structures where keys come from a limited range, *e.g.* very small numbers, which might have several leading zeros: 00000001, 00000011, 00000010 ...  
 
-## Radix Search Trie
+### Radix Search Trie
 
 The Radix Search Trie (from re*trie*val, pronounced "try") is a radix search structure that is independent of the order in which items are inserted, and therefore allows retrieval of the keys in sorted order.  The basic Radix Search trie does not  
 overcome the problems of long sticks of one-way branching, but variations of the trie structure, such as the Patricia trie (*p*ractical *a*lgorithm *t*o *r*etrieve *i*nformation *c*oded *i*n *a*lphanumeric) and the multiway trie reduce the problem of one-way branching.
