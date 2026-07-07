@@ -176,4 +176,9 @@ Another drawback of Digital Search Trees is the possibility of long "stick"-like
 The **Radix Search Trie** (from re*trie*val) is a radix search structure that allows retrieval of the keys in sorted order.  The basic Radix Search trrie does not  
 overcome the problems of long sticks of one-way branching, but variations of the trie structure, such as the Patricia trie (*p*ractical *a*lgorithm *t*o *r*etrieve *i*nformation *c*oded *i*n *a*lphanumeric), support path compression.   
 
+## Wednesday 4:30
+
+Requirements for trie
+challenges
+changeable radix
 
