@@ -148,7 +148,7 @@ similar graphical visualisations for all three algorithms is desirable.
 
 ## Project 3: Radix Search: Digital Search Trees and Tries
 
-While many searching algorithms rely on comparison of the *whole* key to be inserted or searched for with the *whole* keys
+While many searching algorithms rely on comparison of the *entire* key to be inserted or searched for with the *entire* key
 of items already in the data structure, 
 radix search methods examine the search keys *one small piece at a time*.  The small piece can be a single bit, or can be 
 a few bits.  
@@ -156,28 +156,24 @@ a few bits.
 Radix methods provide an easy way to handle variable-length keys, and provide reasonable worst-case performance without
 the complications of balanced trees. 
 
-**Digital search trees** are similar to binary trees, but branching occurs based on the specific bits of the key (e.g. using the first bit at the root, the second bit at the next level, *etc.*) rather than the whole key. 
-
+**Digital search trees** are similar to binary trees, but branching occurs based on the specific bits of the key (*e.g.* using the first bit at the root, the second bit at the next level, *etc.*) rather than the whole key. 
 
 We require an AIA module for Digital Search Trees, which can be constructed largely from code already in the modules for Binary Search Tree,
 Most Significant Digit Radix Sort, and Straight Radix Sort.  The visualisations in these modules are not necessarily the best, however, so
 part of the brief for this team is to develop better visualisations, in consultation with the clients.  As much as possible, this team should liase with the team allocated to Project 1, to incorporate the facility they are building to combine the insert and search functions.
 
+One drawback of Digital Search Trees is that there is no straighforward way to retrieve the items in the data structure.  Consider, for example, successive insertion of the keys A [00001 in a 5-bit representation], S [10011], E [00101], and C [00011]. The Digital Search Tree will have the following structure:
 
+                             A 00001
+                            /       \
+                          E 00101   S 10011
+                          /  
+                         C 00011
 
-### Visualisation in AIA
+Note that E and S fall on either side of the root A, by virtue of their first bit being 0 and 1, respectively, even though both E and S are larger than A.  Thus a traversal will not give the keys in sorted order. 
+Another drawback of Digital Search Trees is the possibility of long "stick"-like structures where keys come from a limited range, *e.g.* very small numbers, which might have several leading zeros: 00000001, 00000011, 00000010 ...  
 
+The **Radix Search Trie** (from re*trie*val) is a radix search structure that allows retrieval of the keys in sorted order.  The basic Radix Search trrie does not  
+overcome the problems of long sticks of one-way branching, but variations of the trie structure, such as the Patricia trie (*p*ractical *a*lgorithm *t*o *r*etrieve *i*nformation *c*oded *i*n *a*lphanumeric), support path compression.   
 
-
-
-
-
-
-We would also like to see new animations for other sorting algorithms
-such as insertion sort and selection sort.  We have pseudocode for
-both these algorithms but would like animations. The look of the
-animations should be guided by the style used in other AIA sorting
-animations. Additionally, if there are some ways in which algorithmic
-complexity could be illustrated better to AIA users, that would be of
-great benefit.
 
