@@ -46,8 +46,8 @@ Binary Search Tree (iterative and recursive codings) and two balanced trees -- t
 and the 2-3-4 Tree.
 
 We would like to add a module for the Splay Tree, a self-adjusting binary search tree.  The Splay Tree
-adjusts its structure at each data item access (insert or search), using the rotation operation. Since code for the 
-rotation operation has already been developed for AVL trees, and the basic structure of the Splay Tree is a
+adjusts its structure at each data item access (both insert and search), using "rotation" operations. Since code for 
+rotation operations has already been developed for AVL trees, and the basic structure of the Splay Tree is a
 binary search tree, it is expected that 
 the Splay Tree module can be built relying on and modifying existing code for Binary Search Trees and AVL trees.
 
@@ -55,14 +55,14 @@ One challenge in the Splay Tree animation will be visualizing how local rotation
 change in the overall structure of the tree. 
 
 In developing this module, we would like the insertion and search functions to be combined so that they can
-be interspersed -- as is currently implemented in the hashing module, but not in the tree algorithms. Ideally there will
-be an input mode such that insert and search (ad later deletion) can be interleaved, as in the Hashing module. Once 
-the Splay Tree module has been completed with the combined insert/search, this facility should be 
-incorporated into the other existing search modules (BST, AVL, and 2-3-4), and the interfaces should be clear, so that the 
-facility to combine insertion and search can be used by the team developing the radix search modules (Project 3).
+be interleaved.  Current insert/search algorithms algorithms allow multiple insertions to build the data structure
+in "insert mode" followed by search operations (that don't change the data structure) in "search mode". Because
+search in Splay Trees changes the data structure,interleaving multiple insert and search operations is important. Once 
+the Splay Tree module has been completed with the combined insert/search, we would like modes to be 
+combined in a similar way for other existing algorithm modules.
 
-Additionally, we would like to start incorporating deletion into the tree data structures.  As deletion 
-from a Splay Tree might be complicated, we propose starting with deletion from a Binary Search Tree (existing module).
+Additionally, we would like to start incorporating deletion into the tree data structures, as is currently supported
+in hashing. Splay Tree and Binary Search Tree (existing module) are the highest priority as they are relatively easy to dp.
 
 
 ## Project 2: Radix Search: Digital Search Trees and Tries
@@ -111,10 +111,9 @@ The radix search trie module will allow insertion and search in a radix search t
 If time permits, it would be desirable to extend the binary Radix Search Trie to a multiway trie, where *R* bits are examined at a time, or to a Patricia Trie, where one-way branching is compressed, bu storing an extra variable in the node, telling which bit to look at next, *i.e.* which bits can be skipped.  
 
 
-## Project 3: Linked list merge sort -- Lee, please complete
+## Project 3: Linked list merge sort
 
-Currently AIA has algorithm animations with well-developed visualisation for
-arrays, various
+Currently AIA has algorithm animations with well-developed visualisation for arrays, various
 forms of trees and graphs, but the visualisation of linked lists in linked-list mergesort
 is rudimentary. 
 
