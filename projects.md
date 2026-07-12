@@ -15,6 +15,7 @@ of the algorithm, with accompanying high level animation and textual
 explanations, students can expand sections of the pseudocode to expose more
 detail. Animation and explanations are controlled in coordinate fashion,
 becoming correspondingly more detailed as the pseudocode is expanded.
+More details are available [here](https://lee-naish.github.io/src/aia/index.html).
 
 The current implementation is primarily written in JavaScript, using
 the popular Node.js/React framework. Most of the code been written
