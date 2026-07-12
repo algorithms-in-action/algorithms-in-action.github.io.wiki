@@ -115,7 +115,7 @@ If time permits, it would be desirable to extend the binary Radix Search Trie to
 
 Currently AIA has algorithm animations with well-developed visualisation for arrays, various
 forms of trees and graphs, but the visualisation of linked lists in linked-list mergesort
-is rudimentary. 
+is less well developed. 
 
 This project will develop the linked list visualisation already present in linked list mergesort,
 making it more similar the array version, amongst other things. If time permits, a bottom-up version of
@@ -130,73 +130,4 @@ module that uses it. It may also be worthwhile reconsidering other aspects of th
 so labels and arrows (representing pointers) can be separated better. There are also other minor layout issues such exactly where the
 arrows start and end.
 
-
-This
-project will develop the linked list visualisation already present in linked list mergesort,
-with consideration of how the
-code could be used or adapted to other linked list algorithms (some of
-which may also be completed in this project).
-
-
-### This next bit is from last year -- Lee, do you want to review and update it, based on
-the work already done on the linked-list mergesort, specify what 's still to be done?
-
-### Preferred visualisation of linked lists
-### I'm not sure we need this, since there is already a visualisation.  I have left it intact
-for now, so the relevant parts can be rescued  for the update.
-
-Linked lists are best represented by either some symbol that represents
-the empty list or an arrow that points to a box that is divided into
-two parts (or two boxes that are joined), representing a list cell.
-The first part/box will contain a list element (the head of the list)
-and the second will contain the empty list symbol or an arrow pointing to
-the next list cell (the tail of the list). AIA has a module that implements
-graphs, including various forms of trees, and this has similar visual
-elements. Extending it to support lists seems like the best solution.
-
-### Visualisation in merge sort
-
-Exactly how the algorithm is visualised will be determined in consultaion
-with the clients, who have some ideas but these may change as prototypes
-are developed.  For example, a key operation in mergesort is merging two
-sorted lists **L** and **R** to form a new list **M**. The two input lists
-could each be displayed horizontally, one above the other. All arrows
-would point to the right. As the merge operation proceeds, the list cells
-could remain in the same positions but the arrows and labels such as **L**
-and **R** could change (helping illustrate that the algorithm changes pointers
-but not the data in list cells). Arrows may then point right, up, down or
-diagonally. At the end of the merge operation the resulting list **M**
-could be re-rendered horizontally for clarity, with all arrows pointing
-to the right again.
-
-### Existing merge sort animation for lists
-
-AIA has a prototype of merge sort for lists implemented (it doesn't
-appear in the menus but can be found from the main page via the search
-function). Some steps of
-the execution are not animated and these need to be filled in.  However,
-the main job is to change the way lists are visualised.  In the prototype,
-lists are represented using two arrays: one for the data (the head of each
-list) and another for the "next pointers" (the tail of each list). Thus
-**head[i]** together with **tail[i]** represent the two components of a
-single list cell.  Instead of a pointer to a list cell we use the index
-of the arrays that represents the next list cell (so the integer **i**
-represents a pointer to the list cell described above). Empty lists are
-represented by "Null". The pseudocode is written so it is independent of
-the way lists are represented and it should remain unchanged in this
-project.  We just want the dual arrays replaced by arrows and boxes
-representing pointers and list cells, respectively.
-
-### put in some leeway for including other sorting algorithsms?
-
-(from last year):
-AIA has several sorting algorithm animations.  Some of these could be
-enhanced and animations for some some simpler sorting algorithms could
-be added.
-
-Top-down merge sort is a doubly recursive algorithm and the
-current animation has a very simple textual visualisation of the stack.
-Both quicksort and radix exchange sort have similar recursive structure
-and the AIA animations have graphical stack visualisations. Having
-similar graphical visualisations for all three algorithms is desirable.
 
