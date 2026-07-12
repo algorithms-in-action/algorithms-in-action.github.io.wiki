@@ -117,6 +117,20 @@ Currently AIA has algorithm animations with well-developed visualisation for arr
 forms of trees and graphs, but the visualisation of linked lists in linked-list mergesort
 is rudimentary. 
 
+This project will develop the linked list visualisation already present in linked list mergesort,
+making it more similar the array version, amongst other things. If time permits, a bottom-up version of
+mergesort for lists will also be implemented (similar to the array version).
+
+A few things are missing from the current list mergesort module or could be improved:
+- Stack visualisation. This currently doesn't exist but can be based closely on the array version.
+- Colour choice. For other data structures the primitives for choosing colours in the animation are done in a consistent
+way that allows a global choice of the colour palette.  The same approach should be used for the linked list module and the mergesort
+module that uses it. It may also be worthwhile reconsidering other aspects of the interface between these modules.
+- Labeling of list cells. Currently the position of labels on list cells is rather limited and it would be good to have more flexibility
+so labels and arrows (representing pointers) can be separated better. There are also other minor layout issues such exactly where the
+arrows start and end.
+
+
 This
 project will develop the linked list visualisation already present in linked list mergesort,
 with consideration of how the
