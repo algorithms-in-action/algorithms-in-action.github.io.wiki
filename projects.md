@@ -62,7 +62,7 @@ the Splay Tree module has been completed with the combined insert/search, we wou
 combined in a similar way for other existing algorithm modules.
 
 Additionally, we would like to start incorporating deletion into the tree data structures, as is currently supported
-in hashing. Splay Tree and Binary Search Tree (existing module) are the highest priority as they are relatively easy to dp.
+in hashing. Splay Tree and Binary Search Tree (existing module) are the highest priority as they are relatively easy to do.
 
 
 ## Project 2: Radix Search: Digital Search Trees and Tries
