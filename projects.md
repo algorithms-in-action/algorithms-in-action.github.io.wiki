@@ -124,8 +124,9 @@ mergesort for lists will also be implemented (similar to the array version).
 
 A few things are missing from the current list mergesort module or could be improved:
 - Stack visualisation. This currently doesn't exist but can be based closely on the array version.
-- Colour choice. For other data structures the primitives for choosing colours in the animation are done in a consistent
-way that allows a global choice of the colour palette.  The same approach should be used for the linked list module and the mergesort
+- Colour choice. For other data structures, there are primitives for choosing colours in the animation are in a consistent
+way that allows a global choice of the colour palette (note: not all code has fully transitioned to this colour interface).
+The same approach should be used for the linked list module and the mergesort
 module that uses it. It may also be worthwhile reconsidering other aspects of the interface between these modules.
 - Labeling of list cells. Currently the position of labels on list cells is rather limited and it would be good to have more flexibility
 so labels and arrows (representing pointers) can be separated better. There are also other minor layout issues such exactly where the
